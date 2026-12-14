@@ -1,0 +1,1 @@
+{"description":"Reusable AI video formula that locks an animated character's look, voice and finish across every shot.","engines":{"node":">=22"},"license":"MIT","name":"lock-look-formula-1214","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
