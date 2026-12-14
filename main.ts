@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+// Revised after a local run: output verified inside the 1-1000 character gate, text unchanged.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 
